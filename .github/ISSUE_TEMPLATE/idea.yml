@@ -1,0 +1,33 @@
+name: Tengo una idea
+description: Propón un minijuego, un escenario, una mejora o algo que falte.
+labels: ["idea"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ¡Nos encantan las ideas! Antes de escribir, recuerda los principios de Pardalis:
+        nunca se castiga, nada requiere leer, el inglés nunca es requisito para avanzar y todo se siente hecho en México.
+  - type: textarea
+    id: idea
+    attributes:
+      label: ¿Cuál es tu idea?
+      placeholder: Un minijuego de lotería en el que Bobby canta las cartas en inglés.
+    validations:
+      required: true
+  - type: textarea
+    id: para-que
+    attributes:
+      label: ¿Qué aprenderían o ganarían las niñas y los niños?
+    validations:
+      required: true
+  - type: dropdown
+    id: ayuda
+    attributes:
+      label: ¿Te gustaría ayudar a hacerla?
+      options:
+        - Sí, quiero programarla
+        - Sí, puedo dibujar o grabar voces
+        - Puedo ayudar a probarla
+        - Por ahora solo la propongo
+    validations:
+      required: true

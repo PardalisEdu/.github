@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Reportar un problema de seguridad o privacidad
+    url: https://github.com/PardalisEdu/.github/blob/main/SECURITY.md
+    about: No lo publiques en un issue. Aquí está cómo reportarlo en privado.
+  - name: Escribirnos
+    url: https://www.pardalis.mx
+    about: Para dudas generales o para colaborar sin usar GitHub, escríbenos a soporte@pardalis.mx.

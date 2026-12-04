@@ -48,7 +48,8 @@ No hace falta saber programar. Buscamos ayuda en:
 - **Docencia y pedagogía** — revisar que lo que se enseña sea adecuado para la edad.
 - **Pruebas** — jugarlo con niñas y niños y contarnos qué funcionó y qué no.
 
-Para empezar, lee el README del repositorio que te interese y abre un *issue* para presentarte o proponer una idea.
+Para empezar, lee la [guía para contribuir](https://github.com/PardalisEdu/.github/blob/main/CONTRIBUTING.md) y el
+README del repositorio que te interese, y abre un *issue* para presentarte o proponer una idea.
 El código, los comentarios y los commits se escriben en español, y se prefiere lo **fácil de entender** a lo corto
 o ingenioso: el proyecto lo mantienen voluntarias y voluntarios.
 
