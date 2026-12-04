@@ -5,7 +5,7 @@
 **Juegos educativos libres y gratuitos para que niñas y niños de primaria se familiaricen con el inglés,
 en escenarios que se sienten como su casa: México.**
 
-[pardalis.mx](https://www.pardalis.mx) · [Motor](https://github.com/PardalisEdu/escenario-engine) · [Escenario Uno](https://github.com/PardalisEdu/EscenarioUno)
+[pardalis.mx](https://www.pardalis.mx) · [Motor](https://github.com/PardalisEdu/escenario-engine) · [Escenario Uno](https://github.com/PardalisEdu/escenario-uno)
 
 </div>
 
@@ -35,8 +35,8 @@ Cuatro principios guían cada nivel y cada minijuego:
 | Repositorio | Qué es | Estado |
 | --- | --- | --- |
 | [**escenario-engine**](https://github.com/PardalisEdu/escenario-engine) | Motor del modo Aventura: personajes 2D «de papel» en escenarios 3D, diálogos, cinemáticas y minijuegos. TypeScript + Three.js. | Versión 3.0 en alfa |
-| [**EscenarioUno**](https://github.com/PardalisEdu/EscenarioUno) | *El mandado para el pozole*: el primer escenario completo, con tres niveles y seis minijuegos en un mercado mexicano. | En desarrollo |
-| [**temporal-site**](https://github.com/PardalisEdu/temporal-site) | Página de [pardalis.mx](https://www.pardalis.mx) mientras preparamos el lanzamiento. | En línea |
+| [**escenario-uno**](https://github.com/PardalisEdu/escenario-uno) | *El mandado para el pozole*: el primer escenario completo, con tres niveles y seis minijuegos en un mercado mexicano. | En desarrollo |
+| [**sitio-temporal**](https://github.com/PardalisEdu/sitio-temporal) | Página de [pardalis.mx](https://www.pardalis.mx) mientras preparamos el lanzamiento. | En línea |
 
 ## Cómo participar
 
