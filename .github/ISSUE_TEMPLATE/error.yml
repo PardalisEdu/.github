@@ -1,0 +1,45 @@
+name: Algo no funciona
+description: Reporta un error en un juego, en el motor o en la documentación.
+labels: ["error"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Gracias por avisarnos. Mientras más detalles, más rápido lo encontramos.
+        Si es un problema de seguridad o de privacidad, **no lo publiques aquí**: escríbenos a soporte@pardalis.mx.
+  - type: textarea
+    id: que-paso
+    attributes:
+      label: ¿Qué pasó?
+      description: Cuéntanos qué viste o escuchaste.
+      placeholder: Al tocar a Doña Tortu, el globo de diálogo sale cortado.
+    validations:
+      required: true
+  - type: textarea
+    id: que-esperabas
+    attributes:
+      label: ¿Qué esperabas que pasara?
+    validations:
+      required: true
+  - type: textarea
+    id: pasos
+    attributes:
+      label: Pasos para que vuelva a pasar
+      placeholder: |
+        1. Abrir el mercado con /?nivel=mercado
+        2. Caminar hasta la tortillería
+        3. Tocar a Doña Tortu
+    validations:
+      required: true
+  - type: input
+    id: dispositivo
+    attributes:
+      label: Dispositivo y navegador
+      placeholder: Tablet Android con Chrome, laptop con Firefox, iPhone con Safari…
+    validations:
+      required: true
+  - type: textarea
+    id: capturas
+    attributes:
+      label: Capturas, video o mensajes de la consola
+      description: Opcional, pero ayuda mucho. Puedes arrastrar archivos aquí.
