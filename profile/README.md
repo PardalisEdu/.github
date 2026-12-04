@@ -1,29 +1,58 @@
-# 🐆 Pardalis 🐾
+<div align="center">
 
-## ¿Par-da- qué? 🤔
+# 🐆 Pardalis
 
-¡Hola, amiguitos! ¿Qué es Pardalis? ¿Una nave espacial? 🚀 ¿Un dinosaurio raro? 🦖 ¡Nope! Pardalis es un proyecto súper mágico y divertido hecho con muuuucho cariño para ayudar a los niños de primaria a sentirse como verdaderos superhéroes del inglés. 💬✨
+**Juegos educativos libres y gratuitos para que niñas y niños de primaria se familiaricen con el inglés,
+en escenarios que se sienten como su casa: México.**
 
-Y sí, es gratis, porque en Pardalis creemos que aprender debería ser tan fácil como comer un rico helado... ¡y nadie cobra por comer helados imaginarios! 🍦😋
+[pardalis.mx](https://www.pardalis.mx) · [Motor](https://github.com/PardalisEdu/escenario-engine) · [Escenario Uno](https://github.com/PardalisEdu/EscenarioUno)
 
-## 💸 ¿Es Gratis?
-
-¡Claro que sí! ¡Y más gratis que un abrazo! Pardalis es totalmente gratis y Open Source, porque creemos que la educación debe estar al alcance de todos los niños y niñas del mundo. 🌎✨
-
-## 🤔 ¿Y por qué Pardalis?
-
-Porque aprender inglés puede ser tan divertido como jugar a las escondidas, y porque nunca es demasiado temprano para empezar a descubrir cosas increíbles.
-
-Y porque somos súper orgullosos de ser 100% mexicanos, así como los tacos, los mariachis y las quesadillas (con o sin queso, ese debate es otro cuento). 🌮🎶
-
-En Pardalis los niños vivirán aventuras llenas de magia, pero sobre todo, llenas de México, donde podrán sentirse como en casa y aprenden.
-
-## 🎨 ¿Quién puede contribuir?
-
-¡Tú, tú y tú también! 🙋‍♂️🙋‍♀️ Aquí no necesitamos que seas experto en programación, ni que sepas pilotar cohetes espaciales. Lo único que necesitas son ganas de divertirte y ayudar, aunque solo sea un poquitito.
-
-Si tienes ganas de aportar algo pequeñito (o grandotote), ¡adelante! Aquí todos somos héroes, incluso si a veces olvidamos nuestra capa en casa. 🦸‍♂️🦸‍♀️✨
+</div>
 
 ---
 
-¡Bienvenido a la familia Pardalis!
+## Qué es Pardalis
+
+Pardalis es un proyecto de código abierto que hace juegos para niñas y niños de **1.º a 3.º de primaria (6 a 9 años)**
+que empiezan a familiarizarse con el inglés. En el **modo Aventura**, Pardi, un ocelote, vive historias cotidianas
+mexicanas —ir al mercado, hacer el mandado, comer con la familia— junto a su primo Bobby, que solo habla inglés.
+El inglés llega jugando, sin clases ni exámenes.
+
+Es **gratis y de código abierto**, porque la educación debe estar al alcance de cualquier niña o niño.
+
+## Cómo diseñamos
+
+Cuatro principios guían cada nivel y cada minijuego:
+
+- **Nunca se castiga.** No hay vidas, ni tiempo que se acaba, ni «perdiste». Un error tiene una reacción amable
+  y se puede intentar de nuevo sin límite.
+- **Nada requiere leer.** En pantalla hay dibujos y números; todo lo demás se dice con voz, en español y en inglés.
+- **El inglés nunca es requisito para avanzar.** Entra poco a poco, con una o dos palabras a la vez y en contexto.
+- **Hecho en México.** Lugares, comida, personajes y humor que niñas y niños reconocen.
+
+## Proyectos
+
+| Repositorio | Qué es | Estado |
+| --- | --- | --- |
+| [**escenario-engine**](https://github.com/PardalisEdu/escenario-engine) | Motor del modo Aventura: personajes 2D «de papel» en escenarios 3D, diálogos, cinemáticas y minijuegos. TypeScript + Three.js. | Versión 3.0 en alfa |
+| [**EscenarioUno**](https://github.com/PardalisEdu/EscenarioUno) | *El mandado para el pozole*: el primer escenario completo, con tres niveles y seis minijuegos en un mercado mexicano. | En desarrollo |
+| [**temporal-site**](https://github.com/PardalisEdu/temporal-site) | Página de [pardalis.mx](https://www.pardalis.mx) mientras preparamos el lanzamiento. | En línea |
+
+## Cómo participar
+
+No hace falta saber programar. Buscamos ayuda en:
+
+- **Código** — el motor, minijuegos nuevos y el sitio. TypeScript, Bun y Three.js.
+- **Ilustración** — personajes, puestos y objetos siguiendo la guía de arte de cada escenario.
+- **Voz** — los diálogos todavía usan voz sintetizada; se necesitan voces en español y en inglés.
+- **Docencia y pedagogía** — revisar que lo que se enseña sea adecuado para la edad.
+- **Pruebas** — jugarlo con niñas y niños y contarnos qué funcionó y qué no.
+
+Para empezar, lee el README del repositorio que te interese y abre un *issue* para presentarte o proponer una idea.
+El código, los comentarios y los commits se escriben en español, y se prefiere lo **fácil de entender** a lo corto
+o ingenioso: el proyecto lo mantienen voluntarias y voluntarios.
+
+## Licencia
+
+El motor y los escenarios se publican bajo la [Mozilla Public License 2.0](https://www.mozilla.org/MPL/2.0/):
+puedes usarlos, estudiarlos y modificarlos libremente, y los cambios a sus archivos se comparten con la misma licencia.
